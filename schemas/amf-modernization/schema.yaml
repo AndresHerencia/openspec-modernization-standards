@@ -1,0 +1,87 @@
+name: amf-modernization
+version: 1
+description: AMF application modernization workflow derived from OpenSpec spec-driven
+artifacts:
+  - id: proposal
+    generates: proposal.md
+    description: Initial proposal defining why and what changes
+    template: proposal.md
+    instruction: |
+      Create the proposal that establishes WHY this change is needed.
+      Preserve the native OpenSpec spec-driven workflow and artifact semantics.
+      Apply the AMF standards:
+      - Explain the problem/opportunity; distinguish confirmed facts, assumptions and unknowns.
+      - Define scope, non-goals, affected capabilities, components, users, consumers and operations.
+      - Describe relevant application baseline and sources; declare gaps rather than inventing facts.
+      - Identify expected impacts, dependencies, constraints and material risks.
+      - State explicitly whether behavior, APIs, events, data or compatibility change. Preserve existing behavior/contracts unless an intentional change is explicit and approved.
+      - Identify human review/approval points for material scope, functional, contractual, architectural or risk decisions. Approval is recorded in the team's normal workflow, not inferred from artifact generation.
+      - Keep technical solution detail in design.md and observable behavior requirements in specs.
+      - Research existing specs before identifying capabilities. Use the OpenSpec CLI instructions and commands for the installed version; do not invent capability paths.
+      - Every change must declare at least one capability or use the native skip_specs mechanism only when no spec-level behavior changes. Do not invent requirements to satisfy validation.
+      Keep the proposal concise. Conditional topics apply only when relevant; do not create empty sections or unsupported fields.
+    requires: []
+  - id: specs
+    generates: "specs/**/*.md"
+    description: Delta specifications for observable behavior and contracts
+    template: spec.md
+    instruction: |
+      Create specifications that define WHAT observable behavior changes, not implementation plans.
+      Apply the AMF standards:
+      - Use atomic, unambiguous and verifiable requirements with scenarios and expected outcomes, following native OpenSpec syntax.
+      - Use supported delta operations ADDED, MODIFIED, REMOVED or RENAMED as appropriate. MODIFIED must contain the complete resulting requirement. REMOVED must include Reason and Migration. RENAMED uses native FROM:/TO: syntax.
+      - Never silently remove or weaken existing requirements. Make intentional changes visible and justified.
+      - Specify API, event, message, data, integration, error and compatibility contracts when affected.
+      - Specify relevant non-functional and failure/retry/degradation behavior when applicable.
+      - Create one spec file per capability identified in proposal, using exact existing paths for modified capabilities. Preserve project organization.
+      - Do not invent behavior or requirements. Record material uncertainty in the appropriate artifact.
+      - Preserve native formatting constraints and validation semantics of the installed OpenSpec version. In particular, use native requirement/scenario heading levels and WHEN/THEN scenario structure.
+      - Do not insert catalog IDs into artifact content.
+      Conditional concerns do not create empty sections. Do not introduce unsupported fields or artifacts.
+    requires:
+      - proposal
+  - id: design
+    generates: design.md
+    description: Technical design, decisions, risks and transition strategy
+    template: design.md
+    instruction: |
+      Create design.md when the change has architectural, cross-cutting, dependency, data, security, performance or migration complexity that benefits from design decisions.
+      Explain HOW the solution satisfies the proposal and specifications.
+      Apply the AMF standards:
+      - Describe relevant current state, constraints, goals/non-goals, components, interfaces, integrations and data flows.
+      - Record significant architectural decisions and rationale; include alternatives and trade-offs when useful.
+      - Address security, privacy, identity, secrets, trust boundaries, observability and operations when relevant.
+      - Define migration, transition, coexistence, compatibility, deployment and rollback when affected.
+      - Make risks, dependencies and unresolved questions explicit; distinguish decisions from options.
+      - Resolve questions that could change specs, solution approach or task breakdown before proceeding; only genuinely deferrable questions remain open.
+      - Avoid repeating proposal/specs; relate decisions to requirements.
+      Use vendor-neutral language unless baseline or an approved decision requires otherwise. Do not invent unsupported fields or artifacts.
+    requires:
+      - proposal
+  - id: tasks
+    generates: tasks.md
+    description: Ordered implementation checklist with verifiable tasks
+    template: tasks.md
+    instruction: |
+      Create an actionable checklist derived from proposal, specs and design.
+      Apply the AMF standards:
+      - Use native checkbox syntax and ordered task groups; each tracked task must have an identifiable, verifiable outcome.
+      - Decompose work into tasks small enough to execute and review; order by dependency.
+      - Maintain traceability to requirements, decisions or deliverables without artificial IDs.
+      - Include tests/validations needed to demonstrate requirements. Include static analysis, security, performance, migration, deployment or operational checks when scope/risk requires.
+      - Each task must state how completion can be verified. Mark complete only after implementation and proportional, locatable evidence exists; otherwise leave pending.
+      - Evidence remains in its system of record (commit, PR, CI, test report, deployment record). Do not duplicate logs/reports in tasks.md or create a parallel Definition of Done.
+      - Keep tasks pending when incomplete or unverifiable.
+      Follow the native OpenSpec task tracking format and workflow.
+    requires:
+      - specs
+      - design
+apply:
+  requires:
+    - tasks
+  tracks: tasks.md
+  instruction: |
+    Read project context and approved OpenSpec artifacts before implementation.
+    Work through pending tasks in dependency order. Verify each result with appropriate tests/checks.
+    Mark a task complete only when implemented and proportional evidence can be located.
+    Pause and request human input when scope, behavior, contracts, architecture, security or material risk decisions are unresolved.
