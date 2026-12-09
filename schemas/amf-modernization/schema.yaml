@@ -42,19 +42,19 @@ artifacts:
       - proposal
   - id: design
     generates: design.md
-    description: Technical design, decisions, risks and transition strategy
+    description: Mandatory technical assessment, design decisions, risks and transition strategy
     template: design.md
     instruction: |
-      Create design.md when the change has architectural, cross-cutting, dependency, data, security, performance or migration complexity that benefits from design decisions.
-      Explain HOW the solution satisfies the proposal and specifications.
+      Create design.md for EVERY change. The technical assessment is mandatory even when the change is small, documentation-only, tooling-only or has no material architectural impact.
+      Explain HOW the change satisfies the proposal and specifications. For changes with no implementation or architectural impact, explicitly state that assessment and explain why no further design decisions are needed. Keep the document proportionate to the change; do not invent components, decisions, risks or migration activities.
       Apply the AMF standards:
-      - Describe relevant current state, constraints, goals/non-goals, components, interfaces, integrations and data flows.
-      - Record significant architectural decisions and rationale; include alternatives and trade-offs when useful.
-      - Address security, privacy, identity, secrets, trust boundaries, observability and operations when relevant.
-      - Define migration, transition, coexistence, compatibility, deployment and rollback when affected.
+      - Describe relevant current state, constraints, goals/non-goals, components, interfaces, integrations and data flows. Explicitly identify non-applicable areas when useful to make the assessment clear.
+      - Record significant technical or architectural decisions and rationale; include alternatives and trade-offs when useful. If no significant decision is needed, state that explicitly.
+      - Assess security, privacy, identity, secrets, trust boundaries, observability and operations; document controls when relevant and state non-applicability where appropriate.
+      - Assess migration, transition, coexistence, compatibility, deployment and rollback; define a strategy when affected and state when no transition is required.
       - Make risks, dependencies and unresolved questions explicit; distinguish decisions from options.
       - Resolve questions that could change specs, solution approach or task breakdown before proceeding; only genuinely deferrable questions remain open.
-      - Avoid repeating proposal/specs; relate decisions to requirements.
+      - Avoid repeating proposal/specs; relate technical assessment and decisions to requirements.
       Use vendor-neutral language unless baseline or an approved decision requires otherwise. Do not invent unsupported fields or artifacts.
     requires:
       - proposal
@@ -63,7 +63,7 @@ artifacts:
     description: Ordered implementation checklist with verifiable tasks
     template: tasks.md
     instruction: |
-      Create an actionable checklist derived from proposal, specs and design.
+      Create an actionable checklist derived from proposal, specs and the mandatory design assessment.
       Apply the AMF standards:
       - Use native checkbox syntax and ordered task groups; each tracked task must have an identifiable, verifiable outcome.
       - Decompose work into tasks small enough to execute and review; order by dependency.
