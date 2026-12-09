@@ -53,13 +53,13 @@ Rule IDs are catalog identifiers for maintenance and traceability. They are not 
 
 | ID | Class | Rule | Verification |
 |---|---|---|---|
-| AMF-OS-DES-001 | O | Describe technical solution satisfying requirements without redefining functional intent. | Decisions relate to corresponding requirements. |
-| AMF-OS-DES-002 | O | Record relevant architectural decisions and rationale; include alternatives/trade-offs when useful. | Significant decisions explain reasons and consequences. |
-| AMF-OS-DES-003 | O | Identify affected components, interfaces, data flows and integrations. | Design explains modified elements and interactions. |
-| AMF-OS-DES-004 | C | Define transition, migration, compatibility and reversal when deployments, data, contracts or consumers are affected. | Viable strategy exists for applicable concerns. |
-| AMF-OS-DES-005 | C | Document security, privacy, secrets, identity and trust-boundary controls when applicable. | Controls reflected and consistent with requirements. |
-| AMF-OS-DES-006 | C | Describe observability and operations when relevant flows are introduced or changed. | Necessary signals identified; unnecessary sensitive data avoided. |
-| AMF-OS-DES-007 | O | Make technical risks, dependencies and open questions affecting implementation visible. | Unresolved matters are not presented as settled. |
+| AMF-OS-DES-001 | O | Every change must include a technical design assessment proportionate to its scope, even when it concludes that no technical or architectural change is needed. | design.md exists for every change and records relevant impact assessment; non-applicable concerns are not artificially expanded. |
+| AMF-OS-DES-002 | O | Record relevant architectural decisions and rationale; include alternatives/trade-offs when useful. | Significant decisions explain reasons and consequences; absence of significant decisions is explicit. |
+| AMF-OS-DES-003 | O | Identify affected components, interfaces, data flows and integrations. | Design explains modified elements and interactions, or explicitly states when none are affected. |
+| AMF-OS-DES-004 | C | Define transition, migration, compatibility and reversal when deployments, data, contracts or consumers are affected. | Viable strategy exists for applicable concerns; non-applicability is stated. |
+| AMF-OS-DES-005 | C | Document security, privacy, secrets, identity and trust-boundary controls when applicable. | Controls reflected and consistent with requirements; non-applicability is assessed. |
+| AMF-OS-DES-006 | C | Describe observability and operations when relevant flows are introduced or changed. | Necessary signals identified; unnecessary sensitive data avoided; non-applicability is assessed. |
+| AMF-OS-DES-007 | O | Make technical risks, dependencies and open questions affecting implementation visible. | Unresolved matters are not presented as settled; absence of material risks/questions is explicit. |
 | AMF-OS-DES-008 | R | Avoid repeating proposal/specs; focus on how and technical consequences. | No extensive duplication of motivation or requirements. |
 
 ## tasks.md

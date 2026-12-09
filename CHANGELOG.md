@@ -3,6 +3,8 @@
 The repository is in draft; no stable release has been published.
 
 ## Unreleased
+- Require a proportionate `design.md` technical assessment for every change, including changes with no material architectural impact.
+- Clarify that non-applicable design concerns must be assessed without inventing decisions, components, risks or migration activities.
 - Initial repository baseline from approved MF-11 design.
 - Initial `amf-modernization` schema derived from OpenSpec `spec-driven`.
 - Normative catalog baseline from MF-10 v0.2 (41 rules).
