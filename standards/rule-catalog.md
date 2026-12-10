@@ -1,6 +1,6 @@
-# AMF OpenSpec standards – normative rule catalog
+# Estándares OpenSpec de AMF: catálogo normativo de reglas
 
-**Baseline:** MF-10 consolidated catalog v0.2. **Status:** technical pilot validation completed in APP-000 with OpenSpec CLI 2.3.0; formal human review and acceptance remain pending.
+**Línea base:** catálogo consolidado MF-10 v0.2. **Estado:** piloto técnico validado en APP-000 con OpenSpec CLI 2.3.0; revisión humana y aceptación formal completadas el 2026-12-09.
 
 ## Classification
 - **O – Obligatoria:** applies to every change within the rule's scope.
