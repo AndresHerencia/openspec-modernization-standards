@@ -55,7 +55,7 @@ Rule IDs are catalog identifiers for maintenance and traceability. They are not 
 |---|---|---|---|
 | AMF-OS-DES-001 | O | Every modernization change MUST include design.md, regardless of complexity or architectural impact. The depth of the technical assessment must be proportional to the change; explicitly state when no relevant architectural impact is identified and do not invent decisions or artificial content. | design.md exists for every change; simple changes contain a concise assessment and explicit impact statement. |
 | AMF-OS-DES-002 | O | Record relevant architectural decisions and rationale; include alternatives/trade-offs when useful. | Significant decisions explain reasons and consequences. |
-| AMF-OS-DES-003 | O | Identify affected components, interfaces, data flows and integrations. | Design explains modified elements and interactions. |
+| AMF-OS-DES-003 | O | Identify affected components, interfaces, data flows and integrations; when none are affected, explicitly state that no relevant impact has been identified. | Design explains affected elements and interactions or records an explicit no-impact assessment. |
 | AMF-OS-DES-004 | C | Define transition, migration, compatibility and reversal when deployments, data, contracts or consumers are affected. | Viable strategy exists for applicable concerns. |
 | AMF-OS-DES-005 | C | Document security, privacy, secrets, identity and trust-boundary controls when applicable. | Controls reflected and consistent with requirements. |
 | AMF-OS-DES-006 | C | Describe observability and operations when relevant flows are introduced or changed. | Necessary signals identified; unnecessary sensitive data avoided. |
