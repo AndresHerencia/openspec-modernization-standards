@@ -6,11 +6,11 @@ Compatibility statements are based on recorded execution evidence. Structural va
 
 | Standards package | OpenSpec CLI | Project-local schema resolution | Artifact workflow evidence | Strict change validation | Status |
 |---|---:|---|---|---|---|
-| Current draft (APP-000 pilot) | 2.3.0 | PASS | PASS — proposal, design and tasks instructions resolved; artifacts present; specs explicitly skipped for this tooling-only change | PASS — valid=true, zero failures, exit code 0 | Technical pilot validated; human acceptance pending |
+| Current draft (APP-000 pilot) | 2.3.0 | PASS | PASS — proposal, design and tasks instructions resolved; artifacts present; specs explicitly skipped for this tooling-only change | PASS — valid=true, zero failures, exit code 0 | Technical pilot validated; human acceptance completed 2026-12-09 |
 
 Evidence is recorded in the Modernization Portfolio at:
 
-`applications/APP-000-hello-world-java/openspec/changes/amf-standard-validation/tasks.md`
+`applications/APP-000-hello-world-java/openspec/changes/archive/2026-12-09-amf-standard-validation/tasks.md`
 
 The recorded evidence establishes:
 - OpenSpec CLI version 2.3.0.
@@ -19,8 +19,9 @@ The recorded evidence establishes:
 - Artifact instructions resolve against amf-modernization; tasks retains its declared dependencies on specs and design, with the specs dependency satisfied through the supported skipped state.
 - openspec show reports zero deltas, and the change has no specs directory.
 - Strict validation of the change reports valid, zero failures and exit code 0; the informational skip-specs notice is expected.
+- The change received formal human approval on 2026-12-09 and was archived through OpenSpec; the archived record is published in the Modernization Portfolio.
 
-This evidence validates the recorded APP-000 project-local schema and change workflow. It does not claim a separate clean-room generation/update test, nor does it constitute formal human acceptance or stable-release approval.
+This evidence validates the recorded APP-000 project-local schema and change workflow. It does not claim a separate clean-room generation/update test, nor does it constitute stable-release approval.
 
 ## Validation protocol for future CLI or schema versions
 
