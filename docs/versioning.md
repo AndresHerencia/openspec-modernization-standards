@@ -1,15 +1,15 @@
-# Versioning and releases
+# Versionado y releases
 
-The standards package follows Semantic Versioning independently of AMF and OpenSpec CLI versions.
+El paquete de estándares utiliza Versionado Semántico de forma independiente de las versiones de AMF y OpenSpec CLI.
 
-- **MAJOR**: incompatible normative rule, artifact structure, schema workflow or consumer contract change.
-- **MINOR**: backward-compatible rule or capability addition.
-- **PATCH**: compatible correction, clarification or editorial/template fix that does not change the standard's contract.
+- **MAJOR:** cambio incompatible en una regla normativa, estructura de artefactos, flujo del schema o contrato con los consumidores.
+- **MINOR:** incorporación compatible de reglas o capacidades.
+- **PATCH:** corrección compatible, aclaración o ajuste editorial/de templates que no cambia el contrato del estándar.
 
-Every stable release includes an immutable `vX.Y.Z` tag, distributable schema package, SHA-256 checksum, changelog entry, tested OpenSpec CLI compatibility and successful schema/pilot evidence.
+Cada release estable incluye un tag inmutable `vX.Y.Z`, paquete de schema distribuible, checksum SHA-256, entrada en el registro de cambios, compatibilidad probada con OpenSpec CLI y evidencia satisfactoria del schema/piloto.
 
-The APP-000 MF-12 technical pilot has been validated with OpenSpec CLI 2.3.0, its evidence is recorded in the Modernization Portfolio, and formal human review/acceptance was completed on 2026-12-09. The accepted change was archived and published in the Portfolio. These steps satisfy the APP-000 pilot and human-acceptance gates; they do not by themselves authorize a stable release.
+El piloto técnico APP-000 de MF-12 fue validado con OpenSpec CLI 2.3.0, su evidencia está registrada en el Portfolio de Modernización y la revisión/aceptación humana formal se completó el 2026-12-09. El change aceptado fue archivado y publicado en el Portfolio. Estos pasos satisfacen los gates del piloto APP-000 y de aceptación humana; por sí solos no autorizan una release estable.
 
-Before publishing a stable release, complete the remaining release preparation and review: verify the distributable package and checksum, changelog, release metadata, and supported CLI compatibility evidence. Applications consume an exact version and Portfolio records that version; no application may track a floating reference.
+Antes de publicar una release estable, completar la preparación y revisión restantes: verificar el paquete distribuible y su checksum, el registro de cambios, los metadatos de la release y la evidencia de compatibilidad con las versiones de CLI soportadas. Las aplicaciones consumen una versión exacta y el Portfolio registra esa versión; ninguna aplicación debe seguir una referencia flotante.
 
-The `version: 1` field in `schema.yaml` is OpenSpec's schema-definition format version, not this package's SemVer.
+El campo `version: 1` de `schema.yaml` corresponde a la versión del formato de definición de schema de OpenSpec, no al SemVer de este paquete.
