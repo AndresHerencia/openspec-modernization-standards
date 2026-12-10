@@ -1,36 +1,37 @@
-# OpenSpec CLI compatibility
+# Compatibilidad con OpenSpec CLI
 
-Compatibility statements are based on recorded execution evidence. Structural validation, artifact workflow checks and human acceptance are separate outcomes.
+Las declaraciones de compatibilidad se basan en evidencia de ejecuciones registradas. La validación estructural, las comprobaciones del flujo de artefactos y la aceptación humana son resultados independientes.
 
-## APP-000 pilot
+## Piloto APP-000
 
-| Standards package | OpenSpec CLI | Project-local schema resolution | Artifact workflow evidence | Strict change validation | Status |
+| Paquete de estándares | OpenSpec CLI | Resolución del schema local del proyecto | Evidencia del flujo de artefactos | Validación estricta del change | Estado |
 |---|---:|---|---|---|---|
-| Current draft (APP-000 pilot) | 2.3.0 | PASS | PASS — proposal, design and tasks instructions resolved; artifacts present; specs explicitly skipped for this tooling-only change | PASS — valid=true, zero failures, exit code 0 | Technical pilot validated; human acceptance completed 2026-12-09 |
+| Borrador actual (piloto APP-000) | 2.3.0 | CORRECTA | CORRECTA: instrucciones de proposal, design y tasks resueltas; artefactos presentes; specs omitido explícitamente para este change de tooling | CORRECTA: valid=true, cero fallos, código de salida 0 | Piloto técnico validado; aceptación humana completada el 2026-12-09 |
 
-Evidence is recorded in the Modernization Portfolio at:
+La evidencia está registrada en el Portfolio de Modernización:
 
 `applications/APP-000-hello-world-java/openspec/changes/archive/2026-12-09-amf-standard-validation/tasks.md`
 
-The recorded evidence establishes:
-- OpenSpec CLI version 2.3.0.
-- Project configuration selects amf-modernization; change-level skip_specs: true is present.
-- OpenSpec status reports proposal, design and tasks as done, and specs as skipped.
-- Artifact instructions resolve against amf-modernization; tasks retains its declared dependencies on specs and design, with the specs dependency satisfied through the supported skipped state.
-- openspec show reports zero deltas, and the change has no specs directory.
-- Strict validation of the change reports valid, zero failures and exit code 0; the informational skip-specs notice is expected.
-- The change received formal human approval on 2026-12-09 and was archived through OpenSpec; the archived record is published in the Modernization Portfolio.
+La evidencia registrada confirma:
 
-This evidence validates the recorded APP-000 project-local schema and change workflow. It does not claim a separate clean-room generation/update test, nor does it constitute stable-release approval.
+- Versión de OpenSpec CLI 2.3.0.
+- La configuración del proyecto selecciona `amf-modernization`; está presente `skip_specs: true` a nivel del change.
+- El estado de OpenSpec informa proposal, design y tasks como completados, y specs como omitido.
+- Las instrucciones de los artefactos se resuelven contra `amf-modernization`; tasks conserva sus dependencias declaradas respecto de specs y design, y la dependencia de specs queda satisfecha mediante el estado de omisión soportado.
+- `openspec show` informa cero diferencias y el change no contiene un directorio specs.
+- La validación estricta del change informa `valid`, cero fallos y código de salida 0; el aviso informativo de omisión de specs es esperado.
+- El change recibió aprobación humana formal el 2026-12-09 y se archivó mediante OpenSpec; el registro archivado está publicado en el Portfolio de Modernización.
 
-## Validation protocol for future CLI or schema versions
+Esta evidencia valida el schema local del proyecto APP-000 y el flujo del change registrado. No afirma que se haya realizado una prueba independiente de generación/actualización en un entorno limpio ni constituye aprobación para publicar una versión estable.
 
-1. Record exact CLI version and environment.
-2. Run `openspec schema validate amf-modernization`.
-3. Run `openspec schema which amf-modernization`; confirm project-level resolution.
-4. Create a controlled change and generate applicable artifacts.
-5. Update an existing artifact and verify schema guidance.
-6. Run native change validation and inspect artifacts.
-7. Record command output, limitations and outcome in the application's system of record.
+## Protocolo de validación para futuras versiones de CLI o del schema
 
-Schema validation proves structural validity only. It does not prove semantic quality, functional correctness or human approval.
+1. Registrar la versión exacta de CLI y el entorno.
+2. Ejecutar `openspec schema validate amf-modernization`.
+3. Ejecutar `openspec schema which amf-modernization` y confirmar la resolución a nivel del proyecto.
+4. Crear un change controlado y generar los artefactos aplicables.
+5. Actualizar un artefacto existente y verificar las instrucciones del schema.
+6. Ejecutar la validación nativa del change e inspeccionar los artefactos.
+7. Registrar la salida de los comandos, las limitaciones y el resultado en el sistema de registro de la aplicación.
+
+La validación del schema demuestra únicamente validez estructural. No demuestra calidad semántica, corrección funcional ni aprobación humana.
