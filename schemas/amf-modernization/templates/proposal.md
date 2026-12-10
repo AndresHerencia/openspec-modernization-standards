@@ -1,32 +1,43 @@
-# Proposal: [change name]
+# Proposal
 
 ## Why
-<!-- Explain the problem/opportunity and why the change is needed. Distinguish evidence from assumptions. -->
+
+<!-- Explain the motivation for this change. What problem does this solve? Why now? Distinguish evidence from assumptions. -->
 
 ## What Changes
-<!-- Summarize intended changes and state whether observable behavior or contracts change. -->
+
+<!-- Describe what will change. Be specific about new capabilities, modifications, or removals. Mark breaking changes with BREAKING. -->
 
 ## Capabilities
+
 ### New Capabilities
-<!-- New durable behavior capabilities and their exact specs/<capability-path>/spec.md paths. -->
+
+<!-- Capabilities being introduced. Name each for a cohesive, durable system behavior. Each creates specs/<capability-path>/spec.md. Use kebab-case for new path segments and follow existing organization. -->
 
 ### Modified Capabilities
-<!-- Existing capabilities whose requirements change, using exact existing paths. Leave empty when none. -->
+
+<!-- Existing capabilities whose REQUIREMENTS change, not implementation only. Use exact paths under openspec/specs/. Leave empty if none. -->
 
 ## Impact
-<!-- Affected code, APIs, dependencies, users, consumers and operations. -->
+
+<!-- Affected code, APIs, dependencies, systems, users, consumers and operations. -->
 
 ## Scope and Non-Goals
-<!-- Included work and explicit exclusions. -->
+
+<!-- Explicitly identify included work and exclusions. -->
 
 ## Application Baseline
-<!-- Relevant current behavior, architecture, dependencies and evidence sources. Declare unknowns. -->
+
+<!-- Relevant current behavior, architecture, dependencies, contracts and evidence sources. Declare unknowns; do not invent facts. -->
 
 ## Constraints, Dependencies and Risks
-<!-- Applicable items only; identify material assumptions. -->
+
+<!-- Applicable constraints, dependencies, assumptions and material risks. Omit non-applicable content. -->
 
 ## Behavior and Contract Preservation
-<!-- What remains unchanged and intentional functional/API/event/data/compatibility changes. -->
+
+<!-- State what remains unchanged and identify intentional functional/API/event/data/compatibility changes. -->
 
 ## Human Review and Approval
-<!-- Identify decisions/control points requiring review. Approval is recorded in the team's normal workflow. -->
+
+<!-- Identify material decisions and review points. Approval is recorded in the team's normal workflow, not inferred from artifact generation. -->
