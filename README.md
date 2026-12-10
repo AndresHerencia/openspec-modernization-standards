@@ -1,52 +1,52 @@
-# OpenSpec Modernization Standards
+# Estándares OpenSpec para la Modernización de Aplicaciones
 
-Versioned OpenSpec schemas and engineering standards for application modernization.
+Schemas de OpenSpec y estándares de ingeniería versionados para la modernización de aplicaciones.
 
-> **Status: draft — APP-000 technical pilot validated and formally accepted; stable release pending.** The APP-000 pilot was validated with OpenSpec CLI 2.3.0, reviewed and formally accepted on 2026-12-09, and archived in the Modernization Portfolio. This repository remains a draft until a separately reviewed stable standards release is published.
+> **Estado: borrador.** El piloto técnico APP-000 fue validado con OpenSpec CLI 2.3.0, revisado y aceptado formalmente el 2026-12-09, y archivado en el Portfolio de Modernización. Este repositorio seguirá en estado borrador hasta que se publique una primera versión estable de los estándares, después de su revisión y aprobación específicas.
 
-## Scope
+## Alcance
 
-This repository is the source of truth for the `amf-modernization` schema, normative rules for OpenSpec artifacts, compatibility information, and adoption/release guidance.
+Este repositorio es la fuente maestra del schema `amf-modernization`, las reglas normativas para los artefactos OpenSpec, la información de compatibilidad y las guías de adopción y publicación.
 
-It does not contain AMF agents, skills, prompts, installer code, application source code, or project-specific OpenSpec changes.
+No contiene agentes, skills, prompts ni código de instalación de AMF; tampoco incluye código fuente de aplicaciones ni cambios OpenSpec específicos de proyectos.
 
-## Responsibilities
+## Responsabilidades
 
-| Asset | Responsibility |
+| Activo | Responsabilidad |
 |---|---|
-| OpenSpec | Change lifecycle, artifact workflow and schema-driven validation |
-| This repository | Master copy of versioned modernization standards and schema |
-| AMF | Reusable agents/skills and guided adoption; future distribution automation |
-| Application repository | Pinned effective schema under `openspec/schemas/amf-modernization/` and project configuration |
-| Modernization Portfolio | Records the exact standards version adopted by each application |
+| OpenSpec | Ciclo de vida de los cambios, flujo de artefactos y validación basada en schemas |
+| Este repositorio | Copia maestra de los estándares de modernización y schemas versionados |
+| AMF | Agentes y skills reutilizables, adopción guiada y futura automatización de distribución |
+| Repositorio de cada aplicación | Schema efectivo fijado bajo `openspec/schemas/amf-modernization/` y configuración del proyecto |
+| Portfolio de Modernización | Registro de la versión exacta de estándares adoptada por cada aplicación |
 
-OpenSpec remains the single source of truth for each change. Do not create parallel plans, duplicate Definition of Done documents, or evidence checklists.
+OpenSpec sigue siendo la única fuente de verdad para cada cambio. No se deben crear planes paralelos, documentos duplicados de Definition of Done ni listas de verificación de evidencias independientes.
 
-## Structure
+## Estructura
 
-- `schemas/amf-modernization/`: distributable schema and templates.
-- `standards/`: normative rule catalog.
-- `compatibility/`: tested OpenSpec CLI compatibility.
-- `docs/`: adoption, versioning and migration.
-- `.github/workflows/`: repository validation automation (to be added after the pilot establishes the supported validation commands).
+- `schemas/amf-modernization/`: schema y templates distribuibles.
+- `standards/`: catálogo de reglas normativas.
+- `compatibility/`: compatibilidad de OpenSpec CLI validada mediante pruebas.
+- `docs/`: adopción, versionado y migración.
+- `.github/workflows/`: automatización de validación del repositorio (se incorporará cuando el piloto permita establecer los comandos de validación soportados).
 
-## Baseline
+## Línea base
 
-- Normative source: MF-10 catalog v0.2 (41 rules: 8 transversal, 8 proposal, 9 specs, 8 design, 8 tasks).
-- Workflow: derived from OpenSpec `spec-driven`; preserve artifact IDs, paths, dependencies and lifecycle.
-- Pilot: APP-000 (Hello World Java).
-- OpenSpec CLI observed in the pilot: 2.3.0. Repository-level compatibility reproduction is pending.
-- No stable release has been published.
+- Fuente normativa: catálogo MF-10 v0.2 (41 reglas: 8 transversales, 8 para proposal, 9 para specs, 8 para design y 8 para tasks).
+- Flujo: derivado de OpenSpec `spec-driven`; conserva los IDs, rutas, dependencias y ciclo de vida de los artefactos.
+- Piloto: APP-000 (Hello World Java).
+- Versión de OpenSpec CLI utilizada en el piloto: 2.3.0. La reproducción de compatibilidad a nivel del repositorio está pendiente.
+- No se ha publicado una versión estable.
 
-## Validation
+## Validación
 
-From an application repository with OpenSpec CLI installed:
+Desde un repositorio de aplicación con OpenSpec CLI instalado:
 
 ```bash
 openspec schema validate amf-modernization
 openspec schema which amf-modernization
 ```
 
-Structural validation does not establish semantic quality or human approval; those are assessed through review and the APP-000 pilot.
+La validación estructural no demuestra calidad semántica ni aprobación humana; estos aspectos se evalúan mediante revisión y el piloto APP-000.
 
-See [adoption](docs/adoption.md), [versioning](docs/versioning.md), [migration](docs/migration-guide.md), [compatibility](compatibility/openspec-cli-compatibility.md) and the [rule catalog](standards/rule-catalog.md).
+Consulta las guías de [adopción](docs/adoption.md), [versionado](docs/versioning.md), [migración](docs/migration-guide.md), [compatibilidad](compatibility/openspec-cli-compatibility.md) y el [catálogo de reglas](standards/rule-catalog.md).
