@@ -1,26 +1,27 @@
-# Adoption guide
+# Guía de adopción
 
-Vendor the selected schema locally in each application repository so the effective standard is explicit, reviewable and reproducible.
+Incorpora localmente el schema seleccionado en cada repositorio de aplicación para que el estándar efectivo sea explícito, revisable y reproducible.
 
-1. Select an exact published standards release.
-2. Download its schema package and verify the published SHA-256 checksum.
-3. Copy package contents into `openspec/schemas/amf-modernization/`.
-4. Set `openspec/config.yaml` to:
+1. Seleccionar una release exacta y publicada de los estándares.
+2. Descargar el paquete del schema y verificar el checksum SHA-256 publicado.
+3. Copiar el contenido del paquete en `openspec/schemas/amf-modernization/`.
+4. Configurar `openspec/config.yaml` de la siguiente manera:
 
 ```yaml
 schema: amf-modernization
 ```
 
-5. Commit the schema and configuration with the application.
-6. Record the exact standards release in the application's Portfolio record.
+5. Confirmar el schema y la configuración junto con la aplicación.
+6. Registrar la release exacta de los estándares en la ficha de la aplicación en el Portfolio.
 
-Never depend on `main`, `latest` or a floating reference.
+Nunca depender de `main`, `latest` ni de referencias flotantes.
 
-## Responsibilities
-- Schema instructions contain normative rules, conditions and constraints. Every modernization change requires proposal.md and design.md; design depth is proportional to complexity and must explicitly state when no relevant architectural impact is identified.
-- Templates provide structure and authoring prompts; they do not duplicate the full rule catalog.
-- OpenSpec validation checks structural constraints supported by the tool. Use skip_specs: true only when no spec-level behavior or contract changes; this skips the specs artifact but does not remove the declared tasks dependencies on specs and design.
-- Human review evaluates semantics, architecture, risk, exceptions and approval gates.
-- Evidence remains in its system of record (commit, PR, CI, test report, deployment system); reference it where useful rather than copying it into artifacts.
+## Responsabilidades
 
-Verify locally with `openspec schema validate amf-modernization` and `openspec schema which amf-modernization`. The project-level schema should resolve from `openspec/schemas/`.
+- Las instrucciones del schema contienen reglas normativas, condiciones y restricciones. Todo cambio de modernización requiere `proposal.md` y `design.md`; la profundidad del diseño es proporcional a la complejidad y debe indicar explícitamente cuando no se identifica un impacto arquitectónico relevante.
+- Los templates proporcionan estructura e indicaciones de autoría; no duplican el catálogo completo de reglas.
+- La validación de OpenSpec comprueba las restricciones estructurales soportadas por la herramienta. Utilizar `skip_specs: true` únicamente cuando no existan cambios de comportamiento o contratos que requieran especificación; esto omite el artefacto specs, pero no elimina las dependencias declaradas de tasks respecto de specs y design.
+- La revisión humana evalúa semántica, arquitectura, riesgo, excepciones y puntos de aprobación.
+- La evidencia permanece en su sistema de registro (commit, PR, CI, informe de pruebas o sistema de despliegue); referenciarla cuando sea útil en lugar de copiarla en los artefactos.
+
+Verificar localmente con `openspec schema validate amf-modernization` y `openspec schema which amf-modernization`. El schema a nivel de proyecto debe resolverse desde `openspec/schemas/`.
