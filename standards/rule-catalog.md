@@ -1,6 +1,6 @@
 # AMF OpenSpec standards – normative rule catalog
 
-**Baseline:** MF-10 consolidated catalog v0.2. **Status:** draft pending review and APP-000 validation (MF-12).
+**Baseline:** MF-10 consolidated catalog v0.2. **Status:** technical pilot validation completed in APP-000 with OpenSpec CLI 2.3.0; formal human review and acceptance remain pending.
 
 ## Classification
 - **O – Obligatoria:** applies to every change within the rule's scope.
@@ -53,7 +53,7 @@ Rule IDs are catalog identifiers for maintenance and traceability. They are not 
 
 | ID | Class | Rule | Verification |
 |---|---|---|---|
-| AMF-OS-DES-001 | O | Describe technical solution satisfying requirements without redefining functional intent. | Decisions relate to corresponding requirements. |
+| AMF-OS-DES-001 | O | Every modernization change MUST include design.md, regardless of complexity or architectural impact. The depth of the technical assessment must be proportional to the change; explicitly state when no relevant architectural impact is identified and do not invent decisions or artificial content. | design.md exists for every change; simple changes contain a concise assessment and explicit impact statement. |
 | AMF-OS-DES-002 | O | Record relevant architectural decisions and rationale; include alternatives/trade-offs when useful. | Significant decisions explain reasons and consequences. |
 | AMF-OS-DES-003 | O | Identify affected components, interfaces, data flows and integrations. | Design explains modified elements and interactions. |
 | AMF-OS-DES-004 | C | Define transition, migration, compatibility and reversal when deployments, data, contracts or consumers are affected. | Viable strategy exists for applicable concerns. |
