@@ -1,10 +1,12 @@
 # Spec Delta
 
 ## Purpose
-<!-- For a new capability only: explain its purpose in 1-2 sentences. Omit for existing capabilities. -->
+
+<!-- New capabilities only: one or two sentences (50+ characters) describing the capability. Omit this section for an existing capability. -->
 
 ## ADDED Requirements
-<!-- New behavior. Follow native OpenSpec syntax. -->
+
+<!-- New observable behavior. -->
 
 ### Requirement: [requirement name]
 The system SHALL [observable, verifiable behavior].
@@ -14,10 +16,13 @@ The system SHALL [observable, verifiable behavior].
 - **THEN** [observable expected result]
 
 ## MODIFIED Requirements
-<!-- Include the complete resulting requirement block, including all scenarios. -->
+
+<!-- Include the complete resulting requirement block, including all scenarios. Preserve the exact requirement name. -->
 
 ## REMOVED Requirements
-<!-- Include Reason and Migration for each intentionally removed requirement. -->
+
+<!-- Include each removed requirement with explicit Reason and Migration. -->
 
 ## RENAMED Requirements
-<!-- Use FROM:/TO: format for name-only changes. -->
+
+<!-- Name-only changes must use native FROM:/TO: syntax. -->
