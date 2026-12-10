@@ -2,7 +2,7 @@
 
 Versioned OpenSpec schemas and engineering standards for application modernization.
 
-> **Status: draft — technical pilot validated; formal human review/acceptance pending.** The APP-000 pilot has validated the project-local schema and strict change validation with OpenSpec CLI 2.3.0. This repository is not yet a stable release; publication remains gated by formal review and acceptance.
+> **Status: draft — APP-000 technical pilot validated and formally accepted; stable release pending.** The APP-000 pilot was validated with OpenSpec CLI 2.3.0, reviewed and formally accepted on 2026-12-09, and archived in the Modernization Portfolio. This repository remains a draft until a separately reviewed stable standards release is published.
 
 ## Scope
 
