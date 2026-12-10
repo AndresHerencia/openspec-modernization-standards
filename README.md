@@ -2,7 +2,7 @@
 
 Versioned OpenSpec schemas and engineering standards for application modernization.
 
-> **Status: draft.** This repository is being established from the approved MF-10 catalog v0.2 and MF-11 design. It is not a stable release. APP-000 validation under MF-12 is required before the first stable release.
+> **Status: draft — technical pilot validated; formal human review/acceptance pending.** The APP-000 pilot has validated the project-local schema and strict change validation with OpenSpec CLI 2.3.0. This repository is not yet a stable release; publication remains gated by formal review and acceptance.
 
 ## Scope
 
